@@ -2,3 +2,6 @@
 
 task3 output
 ![](https://github.com/Anushad4/csee590/blob/master/outputs%20icp1/Screen%20Shot%201940-11-07%20at%204.09.48%20PM.png)
+
+task2 output
+![](https://github.com/Anushad4/csee590/blob/master/outputs%20icp1/Untitled.png)
